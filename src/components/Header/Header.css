@@ -1,3 +1,8 @@
 .header {
     background-color: orange;
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 24px;
+    padding: 16px 20px;
+    text-align: center;
 }
